@@ -1,18 +1,58 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b12">
+<meta name="description" content="RYBAKOVLAB — все ссылки и контакты в одном месте">
+<meta property="og:title" content="RYBAKOVLAB">
+<meta property="og:description" content="Все ссылки и контакты в одном месте">
 <title>RYBAKOVLAB</title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;justify-content:center;align-items:center;background:#0f0f14;font-family:-apple-system,Segoe UI,Roboto,sans-serif;color:#fff}
-.c{width:100%;max-width:420px;padding:24px}h1{text-align:center;letter-spacing:3px;margin:0 0 24px}
-a{display:block;padding:16px;margin:12px 0;border-radius:14px;background:#1d1d27;color:#fff;text-decoration:none;text-align:center;font-size:17px;border:1px solid #2e2e3c}
-a:active,a:hover{background:#2a2a3a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;display:flex;justify-content:center;align-items:center;color:#fff;
+font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.6)),url('background.jpg') no-repeat center center fixed;
+background-size:cover;animation:bgin 1.2s ease both}
+.c{width:100%;max-width:440px;padding:32px 22px}
+.logo{width:96px;height:96px;margin:0 auto 18px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.5);padding:14px;
+animation:pop .8s cubic-bezier(.34,1.56,.64,1) both,float 4s ease-in-out 1s infinite}
+.logo img{width:100%;height:100%;object-fit:contain}
+h1{text-align:center;letter-spacing:4px;margin:0 0 28px;font-size:26px;text-shadow:0 2px 4px rgba(0,0,0,.5);animation:up .7s ease .25s both}
+.sub{text-align:center;color:#d1d1e0;margin:8px 0 28px;font-size:14px;text-shadow:0 1px 3px rgba(0,0,0,.8);animation:up .7s ease .4s both}
+a{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;padding:15px 18px;margin:12px 0;border-radius:16px;color:#fff;text-decoration:none;font-size:17px;font-weight:600;
+background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(10px);
+opacity:0;animation:up .6s ease forwards;transition:transform .2s,background .2s}
+a:nth-of-type(1){animation-delay:.55s}a:nth-of-type(2){animation-delay:.67s}a:nth-of-type(3){animation-delay:.79s}
+a:nth-of-type(4){animation-delay:.91s}a:nth-of-type(5){animation-delay:1.03s}a:nth-of-type(6){animation-delay:1.15s}
+a::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;
+background:linear-gradient(120deg,transparent,rgba(255,255,255,.25),transparent);transform:skewX(-20deg)}
+a:hover::after,a:active::after{animation:shine .8s ease}
+a:hover,a:active{transform:translateY(-3px) scale(1.02);background:rgba(255,255,255,.2)}
+a:hover .i{transform:rotate(-8deg) scale(1.12)}
+a:hover .ar{transform:translateX(5px);opacity:1}
+.i{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;transition:transform .25s}
+.t{flex:1}.ar{opacity:.5;transition:transform .25s,opacity .25s}
+.ph .i{background:#22c55e;animation:pulse 2s infinite 1.5s}
+.tt .i{background:#000;border:1px solid #333}
+.ig .i{background:linear-gradient(45deg,#f9a825,#e1306c,#833ab4)}
+.th .i{background:#1c1c1c;border:1px solid #333}
+.tc .i{background:#229ed9}.tm .i{background:#2aabee}
+footer{text-align:center;color:#a0a0b0;font-size:12px;margin-top:26px;text-shadow:0 1px 3px rgba(0,0,0,.8);animation:up .7s ease 1.3s both}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes bgin{from{opacity:0}to{opacity:1}}
+@keyframes shine{to{left:130%}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}70%{box-shadow:0 0 0 12px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+@media (prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}a{opacity:1}}
 </style></head><body><div class="c">
+<div class="logo"><img src="logo.png" alt="RYBAKOVLAB Logo"></div>
 <h1>RYBAKOVLAB</h1>
-<a href="tel:+375297090721">📞 +375 29 709 07 21</a>
-<a href="https://www.tiktok.com/@rybakovlab">🎵 TikTok</a>
-<a href="https://www.instagram.com/rybakovlab">📸 Instagram</a>
-<a href="https://www.threads.com/@rybakovlab">🧵 Threads</a>
-<a href="https://t.me/+c366IfYFvJViNGVi">✈️ Telegram-канал</a>
-<a href="https://t.me/madxigorx">💬 Написать в Telegram</a>
+<a class="ph" href="tel:+375297090721"><span class="i">📞</span><span class="t">Позвонить<br><small style="font-weight:400;color:#ddd">+375 29 709 07 21</small></span><span class="ar">›</span></a>
+<a class="tm" href="https://t.me/madxigorx"><span class="i">💬</span><span class="t">Написать в Telegram</span><span class="ar">›</span></a>
+<a class="tc" href="https://t.me/+c366IfYFvJViNGVi"><span class="i">✈️</span><span class="t">Telegram-канал</span><span class="ar">›</span></a>
+<a class="ig" href="https://www.instagram.com/rybakovlab"><span class="i">📸</span><span class="t">Instagram</span><span class="ar">›</span></a>
+<a class="tt" href="https://www.tiktok.com/@rybakovlab"><span class="i">🎵</span><span class="t">TikTok</span><span class="ar">›</span></a>
+<a class="th" href="https://www.threads.com/@rybakovlab"><span class="i">🧵</span><span class="t">Threads</span><span class="ar">›</span></a>
+<footer>© RYBAKOVLAB</footer>
 </div></body></html>
